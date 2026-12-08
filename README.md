@@ -28,8 +28,8 @@ ERK is currently in early access. Features are being added incrementally with up
    - [SMURFF](https://github.com/Kerbas-ad-astra/SMURFF)
    - [Rational Resources](https://github.com/JadeOfMaar/RationalResources)
 2. Extract each dependency’s `.zip` and place its folders into your `GameData` directory.
-3. [Download the latest release]([https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository?tool=desktop&platform=windows](https://github.com/Constructalor/Emus-Real-Kerbol/releases))
-4. Extract ERK’s `.zip` and place its folders into your `GameData` directory.
+3. [Download all modules from the latest release]([https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository?tool=desktop&platform=windows](https://github.com/Constructalor/Emus-Real-Kerbol/releases))
+4. Extract each module's `.zip` and place its folders into your `GameData` directory. You should have one `EmusRealKerbol` folder.
 
 ERK should be played on a fresh save.
 
