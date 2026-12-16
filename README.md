@@ -35,10 +35,7 @@ ERK should be played on a fresh save.
 
 ### Visual Mods
 
-ERK is compatible with any visual mods that do not alter the stock planet textures, however some require extra steps to work with ERK.
-
-#### Parallax Continued
-Delete the `Parallax_StockPlanetTextures`, `Parallax_StockScatterTextures` and `Parallax_StockTerrainTextures` folders (and the `Parallax_LifelessEvePatch` folder if installed).
+ERK is compatible with most visual mods right away, however some require extra steps to work with ERK.
 
 #### EVE Volumetric Clouds
 Delete the `StockVolumetricClouds` folder.
